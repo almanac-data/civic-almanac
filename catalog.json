@@ -757,6 +757,14 @@
           "permission": "ok",
           "captured": "2026-09-30",
           "notes": "Wayback capture made while the resource was live."
+        },
+        {
+          "via": "wayback",
+          "url": "https://web.archive.org/web/20261223001338/https://oversight.house.gov/release/oversight-committee-releases-records-provided-by-the-epstein-estate-chairman-comer-provides-statement/",
+          "authenticity": "timestamped",
+          "permission": "ok",
+          "captured": "2026-12-23",
+          "notes": "Recorded by scripts/capture_archives.py on 2026-12-30: the newest existing capture (Save Page Now returned 0)."
         }
       ],
       "coverage": {
@@ -993,6 +1001,14 @@
         "fingerprint_result": "no-baseline"
       },
       "recovery": [
+        {
+          "via": "wayback",
+          "url": "https://web.archive.org/web/20261223204521/https://www.electoralcommission.org.uk/research-reports-and-data",
+          "authenticity": "timestamped",
+          "permission": "ok",
+          "captured": "2026-12-23",
+          "notes": "Recorded by scripts/capture_archives.py on 2026-12-30: the newest existing capture (Save Page Now returned 0)."
+        },
         {
           "via": "wayback",
           "url": "https://web.archive.org/web/20251118014955/https://www.electoralcommission.org.uk/research-reports-and-data",
